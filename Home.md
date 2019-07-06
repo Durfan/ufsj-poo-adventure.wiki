@@ -15,7 +15,7 @@ Distribuídos entre o conjunto de salas existem peças de ouro e diamantes, poç
 
 Ao iniciar o jogo, ouros, diamantes, poções mágicas, chaves, machados e Trolls devem ser distribuídos aleatoriamente dentre as salas. O jogo deve ser inicializado com uma configuração de 20 salas interligadas de acordo com o esquema ilustrado abaixo.
 
-![Mapa](https://github.com/Durfan/ufsj-poo-tp2/blob/master/docs/mapa.png)
+![Mapa](https://github.com/Durfan/ufsj-poo-adventure/blob/master/docs/mapa.png)
 
 Uma vez que todos os elementos estão distribuídos, inicia-se o jogo. O jogador deve ser capaz visualizar as informações de onde ele se entra no momento. Por exemplo, ao entrar em uma sala, ele deve ser capaz de listar:
 
